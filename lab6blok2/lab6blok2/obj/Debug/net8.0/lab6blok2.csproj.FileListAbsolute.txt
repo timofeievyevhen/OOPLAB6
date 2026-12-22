@@ -1,0 +1,14 @@
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\bin\Debug\net8.0\lab6blok2.exe
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\bin\Debug\net8.0\lab6blok2.deps.json
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\bin\Debug\net8.0\lab6blok2.runtimeconfig.json
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\bin\Debug\net8.0\lab6blok2.dll
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\bin\Debug\net8.0\lab6blok2.pdb
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\obj\Debug\net8.0\lab6blok2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\obj\Debug\net8.0\lab6blok2.AssemblyInfoInputs.cache
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\obj\Debug\net8.0\lab6blok2.AssemblyInfo.cs
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\obj\Debug\net8.0\lab6blok2.csproj.CoreCompileInputs.cache
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\obj\Debug\net8.0\lab6blok2.dll
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\obj\Debug\net8.0\refint\lab6blok2.dll
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\obj\Debug\net8.0\lab6blok2.pdb
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\obj\Debug\net8.0\lab6blok2.genruntimeconfig.cache
+C:\Users\Женя\Desktop\lab6blok2\lab6blok2\obj\Debug\net8.0\ref\lab6blok2.dll
